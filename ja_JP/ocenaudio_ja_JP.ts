@@ -4625,11 +4625,11 @@ slowest</source>
     <name>QOcenAudioOpenFilesPlugin</name>
     <message>
         <source>Opened Files</source>
-        <translation>開らいてるファイル</translation>
+        <translation>開いているファイル</translation>
     </message>
     <message>
         <source>Current open files in ocenaudio</source>
-        <translation>ocenaudio上で現在開いてるファイル</translation>
+        <translation>ocenaudio上で現在開いているファイル</translation>
     </message>
     <message>
         <source>Sort List</source>
